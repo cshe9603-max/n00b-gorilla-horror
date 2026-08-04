@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>n00b Gorilla Horror</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>n00b Gorilla Horror</h1>
+    <p class="instructions">Use arrow keys or touch to move. Avoid the gorillas!</p>
+
+    <div class="game-wrap">
+      <canvas id="game" width="640" height="480" aria-label="Gorilla Horror game canvas"></canvas>
+      <div class="hud">
+        <div>Score: <span id="score">0</span></div>
+        <div>Lives: <span id="lives">3</span></div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn">Start / Restart</button>
+    </div>
+
+    <footer>
+      <p>A tiny HTML5 game added by Copilot. Open index.html to play.</p>
+    </footer>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
